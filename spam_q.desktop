@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Spam Q
+Exec=sudo /home/ilya/Программы/Macros/.venv/bin/python /home/ilya/Программы/Macros/spam_q.py
+Type=Application
+Icon=/home/ilya/Игры/Macros/Flower.png
+Comment=
+Path=
+Terminal=false
+StartupNotify=false
