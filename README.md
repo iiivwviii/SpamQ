@@ -1,14 +1,13 @@
 <div align="center">
-<h1 align="center">Albion Online Frost Macros </h1>
+<h1 align="center">Spam <img src="icons/q.png" width="80" align="absmiddle"> - Макрос для Albion Online</h1>
 </div>
 <div align="center">
   <img src="icons/python.png" width="50" alt="Python version">
   <img src="icons/linux.png" width="50" alt="Platform Linux">
 </div>
 
-## <img src="icons/layers.png" width="30" align="absmiddle"> Требования
-
-- Python 3.7+
+## <img src="icons/layers.png" width="30" align="absmiddle"> Описание
+Макрос для автоматического нажатия клавиш Q (и опционально W) при игре за мага холода в Albion Online. Оптимизирован для использования на мировых боссах.
 
 ## <img src="icons/box.png" width="30" align="absmiddle"> Зависимости
 
@@ -23,9 +22,8 @@
 
 ## <img src="icons/tools.png" width="30" align="absmiddle"> Установка
 > [!WARNING]
-> - Для работы требуется права администратора (на Windows)
 > - Может не работать в некоторых приложениях/играх
-> - Для работы на Linux могут потребоваться дополнительные разрешения
+> - Для работы могут потребоваться дополнительные разрешения
 > 
 1. Убедитесь, что у вас установлен Python 3.7+
 2. Установите зависимости:
